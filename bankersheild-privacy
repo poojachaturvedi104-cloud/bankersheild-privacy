@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BankerShield Privacy Policy</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            color: #333;
+        }
+        h1, h2 { color: #1E40AF; }
+        h2 { margin-top: 30px; }
+    </style>
+</head>
+<body>
+    <h1>PRIVACY POLICY – BankerShield</h1>
+    <p><strong>Last Updated:</strong> January 2025</p>
+    
+    <h2>1. INFORMATION WE COLLECT</h2>
+    <ul>
+        <li>Personal Information: Name, bank, employee ID, position, email</li>
+        <li>Payment Information: Payment ID, transaction details (via Razorpay)</li>
+        <li>Consultation Data: Subject, description, urgency level</li>
+        <li>Device Information: App usage patterns</li>
+    </ul>
+    
+    <h2>2. HOW WE USE YOUR DATA</h2>
+    <ul>
+        <li>To provide legal consultation services</li>
+        <li>To process payments and subscriptions</li>
+        <li>To improve app functionality</li>
+        <li>To send notifications and updates</li>
+    </ul>
+    
+    <h2>3. DATA SHARING</h2>
+    <p>We do NOT sell your data. We share information only with:</p>
+    <ul>
+        <li>Firebase (for data storage)</li>
+        <li>Razorpay (for payment processing)</li>
+        <li>Legal consultants (for consultation requests)</li>
+    </ul>
+    
+    <h2>4. DATA SECURITY</h2>
+    <ul>
+        <li>Encrypted communication</li>
+        <li>Secure Firebase authentication</li>
+        <li>SSL/TLS encryption for all transactions</li>
+    </ul>
+    
+    <h2>5. THIRD-PARTY SERVICES</h2>
+    <ul>
+        <li>Firebase Analytics</li>
+        <li>Razorpay Payment Gateway</li>
+        <li>WhatsApp Integration</li>
+    </ul>
+    
+    <h2>6. USER RIGHTS</h2>
+    <p>You can request data deletion by contacting: support@bankersheild.com</p>
+    
+    <h2>7. CONTACT US</h2>
+    <p>For privacy inquiries: support@bankersheild.com / WhatsApp: +91-6265958601</p>
+    
+    <h2>8. POLICY CHANGES</h2>
+    <p>We may update this policy. Continued use means acceptance.</p>
+</body>
+</html>
